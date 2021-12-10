@@ -9,3 +9,8 @@ Ampleforth Governance Token (FORTH)[Contract Address (ERC20)](https://etherscan.
  the adoption the more stable it becomes in relation to build 
  credit contracts for lending
 ```
+
+```javascript
+$ampl is on eth | bsc | avax in that order.
+$forth token is only on ETH
+```
