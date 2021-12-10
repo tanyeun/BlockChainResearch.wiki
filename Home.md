@@ -2,7 +2,7 @@ Welcome to the BlockChain Research wiki!
 
 Chain under study:
 | Name          | Token         | Web   | Note  |
-| ------------- |:-------------:| -----:| -----:|
+| ------------- |:-------------:| -----:| :-----|
 | TON     | TON           | [link](https://ton.org/)      |12/10開始了解 |
 
 
