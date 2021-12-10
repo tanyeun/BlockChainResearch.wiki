@@ -4,6 +4,8 @@
 
 Ampleforth Governance Token (FORTH)[Contract Address (ERC20)](https://etherscan.io/address/0x77fba179c79de5b7653f68b5039af940ada60ce0)<br/>
 
-`$ampl is a stable unit of account for contracts. The bigger 
+```javascript
+ $ampl is a stable unit of account for contracts. The bigger 
  the adoption the more stable it becomes in relation to build 
- credit contracts for lending`
+ credit contracts for lending
+```
