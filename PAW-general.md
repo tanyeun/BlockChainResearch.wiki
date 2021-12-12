@@ -8,3 +8,5 @@ Proof of Growth
 Then allow public access to one of this social media account<br/>
 4. Wait about 10 minutes to receive PAW on your wallet.<br/>
 
+
+[PAW wallet Github](https://github.com/paw-digital/Biome)
