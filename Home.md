@@ -10,3 +10,9 @@ Project under study:
 | Name          | Token         | Web   | Note  |
 | ------------- |:-------------:| -----:| :-----|
 | Amplforce     | AMPL, FORTH   | [link](https://www.ampleforth.org/)      |12/8開始了解 |
+
+
+Project at early stage
+| Name          | Token         | Web   | Note  |
+| ------------- |:-------------:| -----:| :-----|
+| paw.digital| PAW   | [link](https://paw.digital/)      |12/12開始了解 |
